@@ -1,0 +1,18 @@
+{
+    "contact":{
+        "firstName":"Praena",
+        "lastName":"Shrestha",
+        "dateOfBirth":"2003-12-21",
+        "email":"praena@gmail.com",
+        "phone":"9874561230",
+        "address":"kimdol",
+        "city":"city1",
+        "state":"state1",
+        "postal":"1234",
+        "country":"Nepal"
+    },
+    "contactEdit":{
+        "firstName":"Hello"
+    
+    }
+}
